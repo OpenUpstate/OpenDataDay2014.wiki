@@ -1,6 +1,7 @@
 ### Dataset info
 
-...
+* [Downtown Greenville, SC Guest Wi-Fi](https://docs.google.com/spreadsheet/ccc?key=0AtrJrDy31bXbdEg3N1R6Q3d6XzVKVVdXenh1a1hzNFE&usp=sharing)
+  * **needs a license**
 
 ### Tooling
 
