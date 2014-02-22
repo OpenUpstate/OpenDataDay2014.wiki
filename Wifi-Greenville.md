@@ -12,5 +12,5 @@
 * [ReclineJS](http://okfnlabs.org/recline/) for UI
 
 ### JSON Validation
-[GeoJSON](http://geojsonlint.com/)
-[JSON](http://jsonlint.com/)
+* [GeoJSON](http://geojsonlint.com/)
+* [JSON](http://jsonlint.com/)
