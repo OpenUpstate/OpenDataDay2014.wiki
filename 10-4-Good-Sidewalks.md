@@ -1,0 +1,1 @@
+[A mapping of bad sidewalks in GVL](https://maps.google.com/maps/ms?vps=2&ie=UTF8&hl=en&oe=UTF8&msa=0&msid=216820932693231000323.0004c767e69123e501806&dg=feature)
