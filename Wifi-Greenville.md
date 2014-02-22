@@ -12,6 +12,7 @@
 * [Apache CouchDB](http://couchdb.apache.org/) on the laptopz
 * [ReclineJS](http://okfnlabs.org/recline/) for UI
 
-### JSON Validation
-* [GeoJSON](http://geojsonlint.com/)
-* [JSON](http://jsonlint.com/)
+### JSON
+* [GeoJSON Validator](http://geojsonlint.com/)
+* [JSON Validator](http://jsonlint.com/)
+* [GeoJSON Spec](http://geojson.org/)
