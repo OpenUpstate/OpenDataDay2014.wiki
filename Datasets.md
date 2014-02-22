@@ -1,6 +1,10 @@
 Can't have an [OpenDataDay](http://opendataday.org/) without data, now can we?!
 
 * [okfn.org] (http://okfn.org)
+* [opendefinition.org](http://opendefinition.org/) -- license your data
+* [opensource.org](http://opensource.org/) -- license your code
+* [choosealicense.com](http://choosealicense.com/) -- license your code (simpler experience)
+* [creativecommons.org](http://creativecommons.org/) -- license your images, music, etc.
 
 ## "Topic" Dataset Sources (aka, non-regional nor civic neither)
 
