@@ -1,7 +1,9 @@
 ## Downtown Greenville, SC Guest Wi-Fi
+
+###Data
+**needs a license**
 * [Google Docs Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AtrJrDy31bXbdEg3N1R6Q3d6XzVKVVdXenh1a1hzNFE&usp=sharing)
 * [JSON](http://allella.orangecoat.net/opendata/guest-wi-fi-google-spreadsheet-to-geojson.php)
-**needs a license**
 
 
 ### Tooling
