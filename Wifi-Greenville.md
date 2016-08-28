@@ -1,3 +1,6 @@
+#See the new version of this project at#
+https://github.com/codeforgreenville/leaflet-wi-fi-map-using-google-sheets
+
 ## Downtown Greenville, SC Guest Wi-Fi
 
 ###Data
